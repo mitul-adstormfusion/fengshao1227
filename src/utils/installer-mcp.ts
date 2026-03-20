@@ -1,4 +1,5 @@
 import type { AceToolConfig, FastContextConfig } from '../types'
+import type { McpServerConfig } from './mcp'
 import { homedir } from 'node:os'
 import fs from 'fs-extra'
 import { join } from 'pathe'
